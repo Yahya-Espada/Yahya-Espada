@@ -8,205 +8,121 @@ I love building systems that are clean, scalable, and useful. My main goal right
 - 🎓 **Final-year Engineering Student — ESPRIT (TWIN)**  
 - 💼 Actively searching for a **PFE internship (Full Stack JS / Node.js / React / AI / DevOps)**  
 - 💡 Primary Focus: **Node.js, React, Clean Architecture, API design, scalable full‑stack systems**  
-- 🌱 Currently improving: **Angular, Java Spring Boot, UX Design, DevOps basics**  
+- 🌱 Currently improving: **NextJS , NestJS ,Angular, Java Spring Boot, UX Design, DevOps basics**  
 - 🔥 Personal Goal: **Choose a clear path — become excellent at it — and keep learning every day**
 
 ---
 
 ## 🧩 Featured Projects
 
-### 🔹 **DoctiConnect — Concept Project (Presentation Only)**
-This was mainly a **conceptual project** prepared for a presentation.  
-We worked on defining the problem, user journeys, and potential features — but **did not fully develop the platform**.
-- Focus on emergency medical access problems
-- Prepared mockups, architecture ideas, and workflow concepts
-- **Status:** *Concept only — no full implementation*
+### 🔹 **ZC‑Invoice — Summer Internship (Entreprise-Level System)**
+A professional invoicing & quotation management system developed during your internship.
+- Backend seeding, RBAC fixes, admin setup
+- Quotation dropdown integration on the frontend
+- Codebase exploration to understand full stack architecture
+- Weekly meetings, collaboration, and production‑level practices
+- **Tech:** Node.js, React (or company stack)
 
 ---
 
 ### 🔹 **SustainaFood — Intelligent Food Redistribution System** *(PI Project — Team)*
-A team academic project focused on food waste reduction.
-- AI-based expiry prediction & food classification
-- Donation workflow automation (stock, logistics, notifications)
+A large academic project focused on reducing food waste.
+- AI‑driven expiry prediction & food classification
+- Donation workflow automation: stock, logistics, notifications
 - **Stack:** React, Node.js, MongoDB
 
 ---
 
-### 🔹 **GlowFitArena — Gym Management System** *(PI Project — Team)*
-A complete gym management solution built during PI.
-- Desktop app using **JavaFX**
-- Web platform built using **Symfony**
-- Membership, user tracking, admin tools
-- Demonstrated ability to work with multi‑stack environments
-
----
-
-### 🔹 **AS_PlageApp — Beach & Parking Management App** *(Licence Final Project — PFE)*
-Your Licence PFE project.
-- React Native mobile application
-- Parking & beach space allocation
-- Dashboard + role-based features
-
----
-
-### 🔹 **Distributed Web App — Microservices Fundamentals** *(Academic Project)*
-A small academic project, but highly valuable for fundamentals.
-- Applied core distributed systems concepts
-- Microservices with Spring Boot
-- API exposure, communication, modularity
-
----
-
 ### 🔹 **PentaArt — AI Art Prompt Generation & Management Module** *(Academic Project — 2024)*
-A standalone module for managing AI‑generated art prompts.
-- **AI-powered prompt generator** using **Google Gemini Pro API**
-- Built with **Django 5 + DRF**
-- **PostgreSQL** database (4 custom models)
-- **Redis rate limiting** (60 req/min/user)
-- JWT authentication
-- Advanced filtering, tagging, categories
-- Like/save/favorite system, rule-based fallback generation
-- API endpoints for full CRUD & AI generation
-- Optimized using `select_related`, custom permissions, and diagnostics endpoint
-
-Key features include:
-- Prompt generation with 3 temperature variations (0.7, 0.9, 1.1)
-- Full prompt library CRUD
-- Search, filters, pagination
-- User library & favorites
-- Duplicate prevention logic
-- 95%+ generation success rate after testing 500+ requests
+A standalone module enabling users to generate, store, organize, and manage AI-generated prompts.
+- **AI-generated prompts** using **Google Gemini Pro API**
+- Django 5 + DRF backend
+- PostgreSQL + Redis (rate limiting)
+- Authentication, advanced filtering, tagging, categories
+- CRUD operations, favorites, search
+- 95%+ generation success rate after 500 tests
+- Highly optimized with `select_related`, diagnostics endpoints, custom permissions
 
 **Stack:** Django 5, DRF, PostgreSQL, Redis, Gemini API
 
 ---
 
 ### 🔹 **Waste2Product — Environmental Sustainability Platform (Laravel)** *(Major Academic Project)*
-A large multi-module system for waste management, DIY projects, events, tutorials, and community features.
-- Built with **Laravel**, Tailwind, Blade, MySQL/Postgres
-- Multiple modules: Waste management, DIY projects, events, tutorials, user profiles
-- Advanced CRUD, search, filtering, dashboards
-- Admin panel + user dashboards
-- Tunisia‑focused locations, role system, analytics
-- Integration with AI (Gemini for ISO certification suggestions)
+A multi-module platform for waste management, DIY projects, events, tutorials, and community features.
+- **Laravel**, TailwindCSS, Blade
+- Advanced CRUD, dashboards, search, filtering
+- Admin & user portals
+- Tunisia‑focused location features
+- AI suggestions module (Gemini)
 - Forum, marketplace, collection points (depending on branch)
-
-This project shows your ability to build **large-scale full-stack systems** and work with 
-**complex databases, multi-module architecture, and admin interfaces**.
-
----
-
-### 🔹 **ZC‑Invoice — Summer Internship (Entreprise-Level System)**
-A professional invoicing & quotation management system developed during your internship.
-- Worked on backend seeds, RBAC fixes, admin setup
-- Contributed to quotation dropdowns on the frontend
-- Investigated and confirmed tech stack by exploring repo architecture
-- Participated in weekly meetings + team collaboration
-- **Entreprise-ready codebase experience**
 
 ---
 
 ### 🔹 **GlowFitArena — Gym Management System** *(PI Project — Team)*
-A complete gym management platform.
-- Desktop app (JavaFX) + Web version (Symfony)
-- Client tracking, membership management, admin tools
-- Strong teamwork and multi‑tech coordination
+A complete gym management solution.
+- Desktop version (**JavaFX**)
+- Web version (**Symfony**)
+- Membership, user tracking, admin tools
+- Demonstrates multi‑tech coordination
 
 ---
 
 ### 🔹 **AS_PlageApp — Beach & Parking Management App** *(Licence Final Project — PFE)*
-My final project for my **Licence degree**.
-- React Native mobile application
-- Beach and parking space allocation & management
-- Role-based features + clean UI/UX
-- **Stack:** React Native, JavaScript, REST
+React Native mobile app for managing beach and parking space allocations.
+- Role‑based system, clean UI/UX
+- Dashboard + reservation logic
+- **Stack:** React Native, JavaScript
 
 ---
 
-### 🔹 **Distributed Web App — Spring Boot Microservices** *(Academic Project)*
-A small but fundamental project focused on distributed systems concepts.
-- Learned and applied microservices fundamentals
-- Service communication, API exposure, modular design
+### 🔹 **Distributed Web App — Microservices with Spring Boot** *(Academic Project)*
+A small project applying distributed system fundamentals.
+- Microservices principles (communication, modularity)
 - **Stack:** Spring Boot, Java
 
 ---
 
-### 🔹 **### 🔹 **ZC-Invoice System — Summer Internship Project (Entreprise-level)**
-A professional-grade invoicing and quotation management system developed during my **summer internship**.
-- Worked on backend seeding, admin setup, fixing RBAC issues
-- Added dropdown quotation features on the frontend
-- Explored and confirmed full frontend/backend stack used by the company
-- Collaborated on weekly meetings and code reviews
-- **Tech:** Node.js, React (or the company stack you used — let me know if you want exact names)
-
----
-
-### 🔹 Employee Management App (Next.js + Drizzle ORM)**
-A structured full-stack app with clean DB migrations & modern backend.
-- Built using Drizzle ORM with a dedicated `drizzle/` folder
-- CRUD operations, role structure, clean architecture
-- **Stack:** Next.js, Drizzle, TypeScript
-
----
-
-### 🔹 **Google OAuth 2.0 Integration (Within SustainaFood & Employee Management App)**
-You did **not** build a standalone OAuth system — it was integrated as part of two projects:
-- **SustainaFood** → Google OAuth used for authentication
-- **Employee Management App** → Google login integration for quick user access
-
-**Your contribution:**
-- Integrated Google OAuth client on the frontend
-- Connected it to the backend authentication flow
-- Ensured token handling & login workflow worked smoothly
-
-**Note:** *Not a standalone rebuilt implementation — part of larger apps.*
-
----
-
-### 🔹 **SustainaFood — Intelligent Food Redistribution System** *(Academic Project)*
-A platform reducing food waste through optimized donation cycles.
-- AI-driven expiry prediction & food classification
-- Stock/logistics management & automation
-- Notifications & analytics dashboard
-- **Stack:** React, Node.js, MongoDB, ML models
-
----
-
 ### 🔹 **Employee Management App (Next.js + Drizzle ORM)**
-A structured full-stack app with clean DB migrations & modern backend.
-- Built using Drizzle ORM with a dedicated `drizzle/` migration folder
-- CRUD operations, role structure, clean architecture
-- **Stack:** Next.js, Drizzle, TypeScript
+A structured full-stack app with clean architecture and modern tooling.
+- Drizzle ORM with dedicated `drizzle/` migrations folder
+- CRUD, roles, permissions
+- **Stack:** Next.js, Drizzle ORM, TypeScript
 
 ---
 
-### 🔹 **Custom Google OAuth 2.0 Integration**
-Reconstructed OAuth 2.0 from scratch for learning & mastery.
-- Express backend (config, controllers, middleware, routes)
-- Secure refresh & access token flows
-- Frontend integration using React
+### 🔹 **Google OAuth 2.0 Integration (Inside SustainaFood & Employee Management App)**
+Only integrated as part of existing projects — *not a standalone system*.
+- Google OAuth login inside **SustainaFood** and **Employee Management App**
+- Frontend integration + backend connection
+- Token handling & secure login flow
 
 ---
 
 ### 🔹 **ML Multi‑App Suite** *(Academic)*
-Three machine learning mini‑projects:
-1. Food Expiry Prediction  
-2. Donation Demand Forecasting  
-3. Stock Optimization  
+Three ML mini‑projects:
+1. Food Expiry Prediction
+2. Donation Demand Forecasting
+3. Stock Optimization
 
-**Includes:**
-- Data exploration & cleaning
-- KNN, SVM, ADD algorithms
-- Model evaluation & reporting
+**Includes:** data exploration, cleaning, KNN/SVM/ADD models, evaluation.
 
 ---
 
 ### 🔹 **DevOps CI/CD Pipeline (WSL2)**
-A complete DevOps workflow integrating key tools.
-- Jenkins CI · Docker · Docker Compose
-- SonarQube · Nexus artifact repo
-- Prometheus & Grafana monitoring
-- MySQL deployment in containers
+A complete CI/CD pipeline integrating modern DevOps tools.
+- Jenkins CI
+- Docker + Docker Compose
+- SonarQube + Nexus repo
+- Prometheus & Grafana
+- MySQL container deployment
+
+---
+
+### 🔹 **DoctiConnect — Concept Project (Presentation Only)**
+A conceptual healthcare accessibility project.
+- Identified emergency access problems
+- Proposed workflow, user journeys, and feature ideas
+- **Status:** Concept only (no development)
 
 ---
 
