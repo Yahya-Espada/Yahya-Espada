@@ -46,10 +46,3 @@ I'm a software engineering graduate (ESPRIT, 2026). I build backend-heavy web ap
   <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,mysql,postgres,mongodb,redis&theme=dark" alt="Frontend and data" /><br />
   <img src="https://skillicons.dev/icons?i=docker,jenkins,grafana,prometheus,git,linux,postman&theme=dark" alt="DevOps and tools" />
 </p>
-
-### GitHub activity
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Yahya-Espada&show_icons=true&hide_border=true&bg_color=0E1424&title_color=4FD1C5&icon_color=F6AD55&text_color=C9D4E5" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yahya-Espada&layout=compact&hide_border=true&bg_color=0E1424&title_color=4FD1C5&text_color=C9D4E5" height="165" alt="Top languages" />
-</p>
