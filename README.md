@@ -12,7 +12,7 @@ I'm a software engineering graduate (ESPRIT, 2026). I build backend-heavy web ap
 
 - 🧾 **Last project:** rebuilt the core of an invoicing ERP at Zedney Creative, with numbering, payments and totals exact to the millime.
 - 🚴 **Now:** redesigning the backend of **Roadless**, an app for cycling and hiking events.
-- 🔎 **Looking for:** a junior full-stack or backend role, in Tunisia or remote, plus freelance projects.
+- 🔎 **Looking for:** a junior full-stack or backend role anywhere in Europe (ready to relocate), in Tunisia or remote, plus freelance projects.
 - 💬 Arabic · French · English
 
 ### Featured work
